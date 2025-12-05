@@ -1,0 +1,39 @@
+{
+	"name": "aero",
+	"version": "0.0.1",
+	"description": "A lightweight Axios-like HTTP client using Fetch API",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"require": "./dist/index.cjs",
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"prepare": "npm run build",
+		"test": "echo \"no tests yet\""
+	},
+	"keywords": [
+		"http",
+		"fetch",
+		"axios-like",
+		"client"
+	],
+	"author": "anshul choure",
+	"license": "MIT",
+	"devDependencies": {
+		"esbuild": "^0.27.1",
+		"tsup": "^8.0.0",
+		"typescript": "^5.0.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
